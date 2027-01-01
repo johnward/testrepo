@@ -1,0 +1,12 @@
+{
+  "name": "address-book",
+  "private": true,
+  "type": "module",
+  "workspaces": ["server", "web"],
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
+  "scripts": {
+    "test": "npm test --workspaces"
+  }
+}
